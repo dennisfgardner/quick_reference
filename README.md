@@ -2,7 +2,7 @@
 
 Snippets I have useful.
 
-They are orgainzied by application.
+They are organized by application.
 
 - [Terminal](terminal.md)
 - [Git](git.md)

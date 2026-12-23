@@ -53,10 +53,14 @@ Triple combos stack meanings (e.g. `SHIFT+ALT` = move it, the alternate way). No
 |----------|----------|
 | Audio |     `SUPER + CTRL + A` |
 | Bluetooth | `SUPER + CTRL + B` | 
+| Power |   `SUPER + CTRL + P` |
 | Battery |   `SUPER + CTRL + ALT + B` |
 | WiFi |      `SUPER + CTRL + W` |
 | Lock Computer | `SUPER + L` |
 | Computer Menu | `SUPER + ESC`|
+
+You can access the menus of the icons in the upper right with `SUPER + CTRL + <N>`
+where is `<N>` is the position of the icon from left to right, index 1. 
 
 ## Updating
 
